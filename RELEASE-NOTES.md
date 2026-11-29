@@ -9,7 +9,6 @@ Keeps GTK apps (such as Firefox or GIMP) matching your SonicDE theme, fonts and 
 ## 6.8.0 (2026-10-20)
 
 - GTK apps now correctly follow SonicDE into dark mode when you use the Silver dark style.
-- Behind the scenes: version number update.
 
 ## 6.7.5.1 (2026-10-12)
 
@@ -17,7 +16,7 @@ Keeps GTK apps (such as Firefox or GIMP) matching your SonicDE theme, fonts and 
 
 ## 6.7.5 (2026-09-12)
 
-- Behind the scenes: version number update.
+No SonicDE-specific changes in this release; it brings the package up to date with upstream.
 
 ## 6.7.4 (2026-07-14)
 
